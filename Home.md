@@ -2,7 +2,7 @@
 
 ## Overview
 
-This code implements a simple neural network using the previously defined `Mat2D` matrix library. It includes a namespace `MLP` that contains utility functions and a `NeuralNet` class for constructing and training the neural network. Additionally, it provides a `Controller` class for managing the training and testing process.
+This code implements a simple neural network using `Mat2D` matrix library. It includes a namespace `MLP` that contains utility functions and a `NeuralNet` class for constructing and training the neural network. Additionally, it provides a `Controller` class for managing the training and testing process.
 
 ## Namespace `MLP`
 
